@@ -73,6 +73,7 @@ The Gold Layer is the last layer to normalize a transform data using the Silver 
 
 The Gold layer procedures were to normalize and to use silver data tables to create fact and dim views, preparing for aggregations either through Dax or PostgreSQL.
 
+<img width="1045" height="563" alt="image" src="https://github.com/user-attachments/assets/bded7466-1ae8-441b-921c-2a18eab2298d" />
 
 ### Aggregating Results
 
