@@ -93,12 +93,12 @@ The aggregations are solely views created by the gold layer to find customer chu
 
 #### Results
 
-We have found that from initial review there is little churn, with steady growth. However, we lose most of our revenue based on churn from downsell (downgrading subscriptions). 
+We have found that from initial review there is little churn, with steady growth. However, we lose most of our revenue based on churn from downsell (downgrading subscriptions).
 
 <img width="1345" height="761" alt="image" src="https://github.com/user-attachments/assets/9f2c8abf-3eb6-4ec1-b7d6-d1f5fb7e6b62" />
 
 
-We can see that nearing the end of the year we have a steady growth in subscribers with an increase in growth nearing closer to the end of 2024. From our metrics we see that our churn mmr (loss of accounts), however we see our downsell MMR is 
+We can see that nearing the end of the year we have a steady growth in subscribers with an increase in growth nearing closer to the end of 2024. From our metrics we see that our churn mmr (loss of accounts), however we see our downsell MMR towers over our customer churn mrr by 2901%. There for we would need to retain our customers within our own subscription plans. We want to reduce any form of downgrades.
 
 
 <img width="1335" height="750" alt="image" src="https://github.com/user-attachments/assets/a96faf1b-1378-4e87-aad2-fec311b50ceb" />
