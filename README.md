@@ -91,6 +91,15 @@ To use the prepared Gold views to aggregate the data to help find revenue custom
 
 The aggregations are solely views created by the gold layer to find customer churn rates and revenue customer churn rates. We will use these tables to find solutions to our downgrading problem within our SSAS, by looking through customer factors.
 
+<img width="1346" height="758" alt="image" src="https://github.com/user-attachments/assets/831e0443-93a9-4b8f-82a1-586b2e2c15ba" />
+
+<img width="1335" height="750" alt="image" src="https://github.com/user-attachments/assets/a96faf1b-1378-4e87-aad2-fec311b50ceb" />
+
+<img width="1345" height="742" alt="image" src="https://github.com/user-attachments/assets/8d04ba1f-0ba0-44a6-a3a6-e8f5803dffbc" />
+
+
+
+
 ## Licensing
 
 This dataset is fully synthetic and distributed under a permissive MIT-like license.
