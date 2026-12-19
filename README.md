@@ -91,7 +91,15 @@ To use the prepared Gold views to aggregate the data to help find revenue custom
 
 The aggregations are solely views created by the gold layer to find customer churn rates and revenue customer churn rates. We will use these tables to find solutions to our downgrading problem within our SSAS, by looking through customer factors.
 
-<img width="1346" height="758" alt="image" src="https://github.com/user-attachments/assets/831e0443-93a9-4b8f-82a1-586b2e2c15ba" />
+#### Results
+
+We have found that from initial review there is little churn, with steady growth. However, we lose most of our revenue based on churn from downsell (downgrading subscriptions). 
+
+<img width="1345" height="761" alt="image" src="https://github.com/user-attachments/assets/9f2c8abf-3eb6-4ec1-b7d6-d1f5fb7e6b62" />
+
+
+We can see that nearing the end of the year we have a steady growth in subscribers with an increase in growth nearing closer to the end of 2024. From our metrics we see that our churn mmr (loss of accounts), however we see our downsell MMR is 
+
 
 <img width="1335" height="750" alt="image" src="https://github.com/user-attachments/assets/a96faf1b-1378-4e87-aad2-fec311b50ceb" />
 
