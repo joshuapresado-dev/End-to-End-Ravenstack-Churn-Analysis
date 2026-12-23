@@ -89,7 +89,7 @@ To use the prepared Gold views to aggregate the data to help find revenue custom
 
 #### Aggregations
 
-The aggregations are solely views created by the gold layer to find customer churn rates and revenue customer churn rates. We will use these tables to find solutions to our downgrading problem within our SSAS, by looking through customer factors.
+The aggregations are solely views created by the gold layer to find customer churn rates and revenue customer churn rates. We will use these tables to find solutions to our downgrading problem within our SAAS, by looking through customer factors.
 
 #### Results
 
@@ -100,8 +100,12 @@ We have found that from initial review there is little churn, with steady growth
 
 We can see that nearing the end of the year we have a steady growth in subscribers with an increase in growth nearing closer to the end of 2024. From our metrics we see that our churn mmr (loss of accounts), however we see our downsell MMR towers over our customer churn mrr by 2901%. There for we would need to retain our customers within our own subscription plans. We want to reduce any form of downgrades.
 
+This would change our goals from fighting churn to retain our subscribers to either say in their plan or to upgrade. In addition to retaining customers, we should also focus on customer growth by targeting industries and countries.
+
 
 <img width="1335" height="750" alt="image" src="https://github.com/user-attachments/assets/a96faf1b-1378-4e87-aad2-fec311b50ceb" />
+
+From this dash we can easily observe the gap between US and the rest of countries. There is a clear divide when we factor in revenue, therefore I suggest we should focus on advertising
 
 <img width="1345" height="742" alt="image" src="https://github.com/user-attachments/assets/8d04ba1f-0ba0-44a6-a3a6-e8f5803dffbc" />
 
